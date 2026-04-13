@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aivora · One-pager</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Fraunces:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root { --ink:#0a0a0a; --paper:#f5f0e8; --gold:#c9a961; --muted:rgba(245,240,232,0.6); --line:rgba(245,240,232,0.12); --card:rgba(245,240,232,0.04); }
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--ink);color:var(--paper);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+.page{max-width:900px;margin:0 auto;padding:60px 48px;min-height:100vh}
+.header{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:24px;border-bottom:1px solid var(--line);margin-bottom:40px}
+.logo{font-family:'Fraunces',serif;font-size:32px;font-weight:500;letter-spacing:-0.02em}
+.logo em{font-style:italic;color:var(--gold);font-weight:400}
+.tagline{font-family:'Fraunces',serif;font-size:14px;color:var(--muted);letter-spacing:0.1em}
+h1{font-family:'Fraunces',serif;font-weight:300;font-size:52px;line-height:1;letter-spacing:-0.03em;margin-bottom:20px}
+h1 em{font-style:italic;color:var(--gold);font-weight:400}
+.lead{font-size:18px;color:rgba(245,240,232,0.85);margin-bottom:48px;max-width:680px;line-height:1.55}
+h2{font-family:'Fraunces',serif;font-size:22px;font-weight:500;color:var(--gold);margin-bottom:14px;letter-spacing:-0.01em}
+section{margin-bottom:36px}
+p{font-size:15px;color:rgba(245,240,232,0.85)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:12px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.tile{background:var(--card);border:1px solid var(--line);padding:20px;border-radius:8px}
+.tile .n{font-family:'Fraunces',serif;font-size:30px;color:var(--gold);font-weight:400;line-height:1;margin-bottom:6px;display:block}
+.tile .l{font-size:13px;color:var(--muted)}
+.row{display:grid;grid-template-columns:140px 1fr;gap:20px;margin-bottom:10px;font-size:14px}
+.row strong{color:var(--gold);font-family:'Fraunces',serif;font-weight:500;font-size:15px}
+.footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;display:flex;justify-content:space-between}
+ul{list-style:none;font-size:14px}
+ul li{padding:4px 0}
+ul li::before{content:"— ";color:var(--gold)}
+.cta{margin-top:40px;padding:28px;border:1px solid var(--gold);background:rgba(201,169,97,0.04);border-radius:12px;text-align:center}
+.cta h3{font-family:'Fraunces',serif;font-size:22px;font-weight:400;margin-bottom:8px}
+.cta p{font-size:14px;color:var(--muted)}
+
+@media print{body{background:white;color:black}.page{padding:24px;max-width:none}.tile{background:#f5f0e8;border-color:#ddd}.cta{background:#f5f0e8}.row strong,.tile .n,.logo em,h2,ul li::before,.tagline{color:#8a7236}.lead,p,.row,.tile .l,.footer{color:#222}.cta{border-color:#8a7236}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="header">
+  <div class="logo">Aiv<em>o</em>ra</div>
+  <div class="tagline">One-pager · апрель 2026</div>
+</div>
+
+<h1>AI-студия контента<br>для <em>экспертов</em>.</h1>
+<p class="lead">
+  Коуч, психолог, юрист, тренер, врач — даёт 5 минут видео.
+  Aivora отдаёт 30 дней контента: посты, reels, обложки, лип-синк на 3 языка,
+  авто-публикацию в 5 каналов. Месяц работы SMM-команды за час.
+</p>
+
+<section>
+  <h2>Что уникального</h2>
+  <p>На рынке есть инструменты (Midjourney, Runway, HeyGen, Canva AI) — но нет end-to-end конвейера
+  именно для экспертов. Мы не продаём «доступ к моделям». Мы продаём готовый результат: календарь
+  контента на месяц, в стиле конкретного бренда, готовый к публикации.</p>
+</section>
+
+<section>
+  <h2>Как работает</h2>
+  <div class="grid">
+    <div class="tile"><span class="n">i</span><span class="l">Эксперт: 1 видео + бриф</span></div>
+    <div class="tile"><span class="n">ii</span><span class="l">Рой из 8 агентов собирает пакет</span></div>
+    <div class="tile"><span class="n">iii</span><span class="l">30 дней контента в календаре</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Рынок</h2>
+  <div class="row"><strong>TAM</strong><span>$80B к 2030 — GenAI content creation, CAGR 32.5% (Grand View)</span></div>
+  <div class="row"><strong>SAM</strong><span>$7-9B — AI video+image для creators в 2026</span></div>
+  <div class="row"><strong>SOM 3 года</strong><span>$82M ARR — 50K платящих экспертов × $136 blended ARPU</span></div>
+  <div class="row"><strong>Creator economy</strong><span>$250B (2026) → $480B (2027), 207M creators, 50M pro (Goldman)</span></div>
+</section>
+
+<section>
+  <h2>Тарифы</h2>
+  <div class="grid">
+    <div class="tile"><span class="n">$29</span><span class="l">Lite — 10 постов + 3 reels</span></div>
+    <div class="tile"><span class="n">$99</span><span class="l">Pro — 30 постов + 15 reels + 3 языка</span></div>
+    <div class="tile"><span class="n">$299</span><span class="l">Studio — команда 5 юзеров</span></div>
+  </div>
+  <p style="margin-top:12px;font-size:13px;color:var(--muted)">+ Agency $1,490/мес — white-label для SMM-студий (10 клиентов)</p>
+</section>
+
+<section>
+  <h2>Unit-экономика (Pro, реалист)</h2>
+  <div class="row"><strong>Gross margin</strong><span>71% · $70 валовой с подписки Pro</span></div>
+  <div class="row"><strong>CAC</strong><span>$35 — нишевые Telegram-каналы + инфлюенсеры (микро-таргет)</span></div>
+  <div class="row"><strong>LTV / CAC</strong><span>12.2× реалист · 3.9× пессим. Индустрия-медиана 3.2-3.6× (Benchmarkit)</span></div>
+  <div class="row"><strong>Payback</strong><span>0.5 месяца vs индустрия &lt;12 мес</span></div>
+</section>
+
+<section>
+  <h2>Прогноз 12 мес (реалист)</h2>
+  <div class="grid">
+    <div class="tile"><span class="n">M3</span><span class="l">Break-even: $11K MRR</span></div>
+    <div class="tile"><span class="n">M6</span><span class="l">296 клиентов, $40K MRR</span></div>
+    <div class="tile"><span class="n">M12</span><span class="l">1 150+ клиентов, $1.9M ARR</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Технология</h2>
+  <p>Своя оркестрация на 8 AI-агентах (hierarchical swarm).
+  Генерация — fal.ai (200+ моделей: Flux, Kling, Veo, Nano Banana).
+  Голос — ElevenLabs. Публикация — прямые API платформ.
+  Юрисдикция — Грузия (Virtual Zone, 0% корп-налог), Stripe USD.</p>
+</section>
+
+<section>
+  <h2>Почему мы</h2>
+  <p>Готовая AI-инфраструктура: иерархический swarm из 60+ типизированных агентов, shared memory,
+  content-engine, интеграции fal.ai + ElevenLabs. 18+ месяцев разработки уже сделано.
+  Aivora — не концепт, а упаковка работающего пайплайна. От закрытой альфы до публичного MVP — 6-8 недель.</p>
+</section>
+
+<section>
+  <h2>Команда</h2>
+  <ul>
+    <li>Founder · Алекс — продукт, AI-архитектура, 10+ лет в tech</li>
+    <li>Ищем: co-founder Growth/Marketing (equity partner)</li>
+    <li>Ищем: 3-5 клиентов-евангелистов в нишах (пилот 3 мес бесплатно)</li>
+  </ul>
+</section>
+
+<div class="cta">
+  <h3>Следующий шаг — разговор, не раунд.</h3>
+  <p>Если идея отзывается — 30 минут разговора без презентаций.</p>
+</div>
+
+<div class="footer">
+  <span>Aivora · Confidential</span>
+  <span>alex@aivora.ai · pitch v1</span>
+</div>
+
+</div>
+</body>
+</html>
